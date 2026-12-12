@@ -3,7 +3,7 @@ name = "stridelabs-docs-theme"
 version = "0.2.2"
 description = "Shared StrideLabs documentation theme for Zensical sites"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.13"
 license = { text = "MIT" }
 authors = [{ name = "Charlie Knudsen" }]
 keywords = ["zensical", "mkdocs", "documentation", "theme"]

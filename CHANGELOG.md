@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+### Changed
+
+- **Requires Python 3.13+** (was 3.10+). Every StrideLabs docs build already
+  runs on 3.13, and Zensical dropped Python 3.10 after 0.0.67, so the old floor
+  only kept a stale Zensical in the lock. `.python-version` pins local
+  development to 3.13 as well. A consuming site moving to this release must
+  raise its own `requires-python` to `>=3.13`, or `uv lock` can't resolve the
+  theme for 3.12.
+
 ## v0.2.2
 
 ### Fixed
